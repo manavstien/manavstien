@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Manav Sharma 👋
 
-<!--
-**manavstien/manavstien** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineer | Cloud & DevOps Enthusiast
 
-Here are some ideas to get you started:
+I'm a software engineer with a background in cloud computing, interested in building applications, integrations, and reliable infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Working with Java, Gosu, SQL, and React.
+- ☁️ Exploring cloud computing and DevOps practices.
+- 🐧 Practising Linux, Bash scripting, Git, and GitHub.
+- 🚀 Currently working through the **90 Days of DevOps** challenge.
+- 🔧 Exploring CI/CD, automation, Docker, and cloud technologies.
+
+### Technologies & Tools
+
+**Development:** Java, Gosu, JavaScript, React, SQL
+
+**DevOps & Cloud:** Linux, Bash, Git, GitHub, AWS, Docker
+
+**Tools:** IntelliJ IDEA, Gradle, GitHub CLI
+
+### Featured Projects
+
+- [90 Days of DevOps](https://github.com/manavstien/90DaysOfDevOpsforManav) – My hands-on DevOps learning journey.
+- [GitHub CLI Practice](https://github.com/manavstien/day26-gh-cli-practice) – Repository for GitHub CLI exercises.
+- [Static Web App](https://github.com/manavstien/my-first-static-web-app) – My web development project.
+
+### Connect
+
+- GitHub: [@manavstien](https://github.com/manavstien)
+- LinkedIn: [Add your LinkedIn profile URL here](YOUR_LINKEDIN_URL)
+
+---
+
+*Learning, building, and improving every day.*
